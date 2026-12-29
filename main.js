@@ -52,6 +52,19 @@ function translateAnd() {
 }
 
 
+// Shake animation #development 
+// Stap 1: querySelector
+let developmentLink = document.querySelector('a[href="#development"]')
+
+// Stap 2: addEventListener
+developmentLink.addEventListener('dblclick', shakeDevelopment)
+
+// Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
+function shakeDevelopment() {
+  developmentLink.classList.toggle('shake')
+}
+
+
 // Color animation #sprint5 
 // Stap 1: querySelector
 let sprint5Link = document.querySelector('a[href="#sprint-5"]')
