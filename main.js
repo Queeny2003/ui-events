@@ -39,6 +39,19 @@ function scaleFrontend() {
 }
 
 
+// Translate animation #and 
+// Stap 1: querySelector
+let andLink = document.querySelector('a[href="#and"]')
+
+// Stap 2: addEventListener
+andLink.addEventListener('click', translateAnd)
+
+// Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
+function translateAnd() {
+  andLink.classList.toggle('translate')
+}
+
+
 // Color animation #sprint5 
 // Stap 1: querySelector
 let sprint5Link = document.querySelector('a[href="#sprint-5"]')

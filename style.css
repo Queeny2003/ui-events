@@ -95,6 +95,15 @@ a[href="#design"] {
   50% {transform: scale(1.5);}
 }
 
+/* Translate animation on the And link */
+.translate {
+  animation: translate 1s;
+}
+
+@keyframes translate {
+  50% {transform: translateX(40px);}
+}
+
 .focus {
   animation: colors 5s;
 }
