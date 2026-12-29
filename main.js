@@ -30,6 +30,21 @@ designLink.addEventListener('animationend', jumpHandler)
 
 // Stap 2: addEventListener
 // scaleLink.addEventListener...
+// Color animation #sprint5 
+// Stap 1: querySelector
+let sprint5Link = document.querySelector('a[href="#sprint-5"]')
+
+// Stap 2: addEventListener
+sprint5Link.addEventListener('focus', focusSprint5)
+
+// Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
+function focusSprint5() {
+  console.log('focus werkt')
+  sprint5Link.classList.toggle('focus')
+}
+
+// Remove the class when the animation ends 
+sprint5Link.addEventListener('animationend', focusSprint5)
 
 
 

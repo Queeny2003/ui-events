@@ -83,4 +83,14 @@ a[href="#design"] {
 }
 
 
-/* Hieronder komen jouw animaties en stijlen */
+/* Hieronder komen jouw animaties en stijlen *//* Color change animation on the Sprint 5 link */
+.focus {
+  animation: colors 5s;
+}
+
+@keyframes colors {
+  0%   {background-color: red;}
+  25%  {background-color: yellow;}
+  50%  {background-color: blue;}
+  100% {background-color: green;}
+}
