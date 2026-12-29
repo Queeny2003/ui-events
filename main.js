@@ -20,16 +20,25 @@ function jumpHandler() {
 designLink.addEventListener('animationend', jumpHandler)
 
 
-
-
 // Ga zelf verder met de overige elementen, aan de hand van de instructies
 // Maak bijvoorbeeld een scale animatie als je op de Frontend link klikt
 
+// Scale animation #frontend
 // Stap 1: querySelector
-// let scaleLink = document.querySelector...
+// let scaleLink = document.querySelector('a[href="#"])
+let frontendLink = document.querySelector('a[href="#frontend"]')
 
 // Stap 2: addEventListener
 // scaleLink.addEventListener...
+frontendLink.addEventListener('click', scaleFrontend)
+
+// Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
+// scaleLink.classList.toggle...
+function scaleFrontend() {
+  frontendLink.classList.toggle('scale')
+}
+
+
 // Color animation #sprint5 
 // Stap 1: querySelector
 let sprint5Link = document.querySelector('a[href="#sprint-5"]')
