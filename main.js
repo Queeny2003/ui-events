@@ -31,5 +31,75 @@ designLink.addEventListener('animationend', jumpHandler)
 // Stap 2: addEventListener
 // scaleLink.addEventListener...
 
+
+
+// Stap 1: querySelector
+
+// Stap 2: addEventListener
+
 // Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
-// scaleLink.classList.toggle...
+
+
+
+// Stap 1: querySelector
+
+// Stap 2: addEventListener
+
+// Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
+
+
+
+// Stap 1: querySelector
+
+// Stap 2: addEventListener
+
+// Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
+
+
+
+// Stap 1: querySelector
+
+// Stap 2: addEventListener
+
+// Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
+
+
+
+// Stap 1: querySelector
+
+// Stap 2: addEventListener
+
+// Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
+
+
+
+// Stap 1: querySelector
+
+// Stap 2: addEventListener
+
+// Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
+
+
+
+// Stap 1: querySelector
+
+// Stap 2: addEventListener
+
+// Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
+
+
+
+// Stap 1: querySelector
+
+// Stap 2: addEventListener
+
+// Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
+
+
+
+// Stap 1: querySelector
+
+// Stap 2: addEventListener
+
+// Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
+
