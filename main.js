@@ -38,7 +38,7 @@ frontendLink.addEventListener('click', scaleFrontend)
 function scaleFrontend() {
   frontendLink.classList.toggle('scale')
 }
-
+frontendLink.addEventListener('animationend', scaleFrontend)
 
 // Translate animation #and 
 // Stap 1: querySelector
@@ -51,7 +51,7 @@ andLink.addEventListener('click', translateAnd)
 function translateAnd() {
   andLink.classList.toggle('translate')
 }
-
+andLink.addEventListener('animationend', translateAnd)
 
 // Shake animation #development 
 // Stap 1: querySelector
@@ -64,7 +64,7 @@ developmentLink.addEventListener('dblclick', shakeDevelopment)
 function shakeDevelopment() {
   developmentLink.classList.toggle('shake')
 }
-
+developmentLink.addEventListener('animationend', shakeDevelopment)
 
 // Color animation #sprint5 
 // Stap 1: querySelector
@@ -75,7 +75,6 @@ sprint5Link.addEventListener('focus', focusSprint5)
 
 // Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
 function focusSprint5() {
-  console.log('focus werkt')
   sprint5Link.classList.toggle('focus')
 }
 
