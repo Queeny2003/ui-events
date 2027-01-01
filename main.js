@@ -114,12 +114,24 @@ sprint5Link.addEventListener('animationend', focusSprint5)
 // Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
 
 
+// Flip animation #Flow
 
 // Stap 1: querySelector
+let flowLink = document.querySelector('a[href="#flow"]')
 
 // Stap 2: addEventListener
+flowLink.addEventListener('mousedown', flipFlow)
+flowLink.addEventListener('mouseup', unflipFlow)
 
 // Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
+function flipFlow() {
+  flowLink.classList.add('flip')
+}
+
+// Remove the class when the animation ends 
+function unflipFlow() {
+  flowLink.classList.remove('flip')
+}
 
 
 // Color change keytouch #User 
