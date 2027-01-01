@@ -121,6 +121,17 @@ a[href="#design"] {
 }
 
 /* Color change animation on the Sprint 5 link */
+/* Text switch on the Fix link */
+
+.gefixt {
+  background: var(--highlight-primary);
+  color: var(--secondary);
+}
+
+a.gefixt:hover {
+  color: var(--secondary);
+}
+
 /* Rotate animation on the The link */
 .rotate {
   animation-name: rotate;
