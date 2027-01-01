@@ -77,12 +77,17 @@ let sprint5Link = document.querySelector('a[href="#sprint-5"]')
 
 // Stap 2: addEventListener
 sprint5Link.addEventListener('focus', focusSprint5)
+sprint5Link.addEventListener('animationend', removeSprint5)
 
 // Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
 function focusSprint5() {
+  sprint5Link.classList.add ('down')
 }
 
 // Remove the class when the animation ends 
+function removeSprint5() {
+  sprint5Link.classList.remove('down')
+}
 
 // Text switch #fix
 
