@@ -92,11 +92,22 @@ function removeSprint5() {
 // Text switch #fix
 
 // Stap 1: querySelector
+let fixLink = document.querySelector('a[href="#fix"]')
 
 // Stap 2: addEventListener
+fixLink.addEventListener('mouseover', changeFix)
+fixLink.addEventListener('mouseout', resetFix)
 
 // Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
+function changeFix() {
+  fixLink.textContent = 'Gefixt!'
+  fixLink.classList.add('gefixt')
+}
 
+function resetFix() {
+  fixLink.textContent = 'Fix'
+  fixLink.classList.remove('gefixt')
+}
 
 // Rotate animation #The 
 
