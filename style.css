@@ -132,4 +132,7 @@ a[href="#design"] {
   25%  {background-color: yellow;}
   50%  {background-color: blue;}
   100% {background-color: green;}
+}/* Precise cursor animation on the Interaction link */
+a[href="#interaction"] {
+  cursor: crosshair;
 }
