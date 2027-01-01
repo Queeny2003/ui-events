@@ -40,7 +40,6 @@ li {
   }
 }
 
-
 /* UI Event Classes */
 
 /* Jump animation on the Design link */
@@ -82,7 +81,6 @@ a[href="#design"] {
   }
 }
 
-
 /* Hieronder komen jouw animaties en stijlen */
 
 /* Scale animation on the Frontend link */
@@ -123,8 +121,6 @@ a[href="#design"] {
 }
 
 /* Color change animation on the Sprint 5 link */
-.focus {
-  animation: colors 5s;
 /* Flip animation on the Flow link */
 a[href="#flow"] {
   transition: transform 0.4s;
@@ -157,12 +153,6 @@ a[href="#events"].big-text {
   font-size: 4rem;
 }
 
-@keyframes colors {
-  0%   {background-color: red;}
-  25%  {background-color: yellow;}
-  50%  {background-color: blue;}
-  100% {background-color: green;}
-}/* Precise cursor animation on the Interaction link */
 a[href="#interaction"] {
   cursor: crosshair;
 }

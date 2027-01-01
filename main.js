@@ -53,7 +53,6 @@ function translateAnd() {
 }
 andLink.addEventListener('animationend', translateAnd)
 
-// Shake animation #development 
 // Stap 1: querySelector
 let developmentLink = document.querySelector('a[href="#development"]')
 
@@ -75,20 +74,9 @@ sprint5Link.addEventListener('focus', focusSprint5)
 
 // Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
 function focusSprint5() {
-  sprint5Link.classList.toggle('focus')
 }
 
 // Remove the class when the animation ends 
-sprint5Link.addEventListener('animationend', focusSprint5)
-
-
-
-// Stap 1: querySelector
-
-// Stap 2: addEventListener
-
-// Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
-
 
 
 // Stap 1: querySelector
@@ -103,15 +91,9 @@ sprint5Link.addEventListener('animationend', focusSprint5)
 
 // Stap 2: addEventListener
 
-// Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
-
-
-
-// Stap 1: querySelector
-
-// Stap 2: addEventListener
 
 // Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
+
 
 
 // Flip animation #Flow
