@@ -96,13 +96,23 @@ function focusSprint5() {
 // Rotate animation #The 
 
 // Stap 1: querySelector
+let theLink = document.querySelector('a[href="#the"]')
 
 // Stap 2: addEventListener
 
+theLink.addEventListener('mouseout', rotateThe)
+theLink.addEventListener('animationend', removeThe)
 
 // Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
 
+function rotateThe() {
+  theLink.classList.add('rotate')
+}
 
+// Remove the class when the animation ends 
+function removeThe() {
+  theLink.classList.remove('rotate')
+}
 
 // Flip animation #Flow
 
