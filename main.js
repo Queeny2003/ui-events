@@ -130,12 +130,22 @@ sprint5Link.addEventListener('animationend', focusSprint5)
 // Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
 
 
+// Inflate and deflate animation #Interface
 
 // Stap 1: querySelector
+let interfaceLink = document.querySelector('a[href="#interface"]')
 
 // Stap 2: addEventListener
+document.addEventListener('keydown', inflate)
+document.addEventListener('keyup', deflate)
 
 // Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
+function inflate() {
+  interfaceLink.classList.add('balloon')
+}
+function deflate() {
+  interfaceLink.classList.remove('balloon')
+}
 
 
 // Text resize scroll #Events 
