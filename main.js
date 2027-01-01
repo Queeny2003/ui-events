@@ -122,13 +122,20 @@ sprint5Link.addEventListener('animationend', focusSprint5)
 // Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
 
 
+// Color change keytouch #User 
 
 // Stap 1: querySelector
+let userLink = document.querySelector('a[href="#user"]')
 
 // Stap 2: addEventListener
+document.addEventListener('keyup', colorUser)
 
 // Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
-
+function colorUser(event) {
+  if (event.key === 'r') userLink.style.backgroundColor = 'red'
+  if (event.key === 'g') userLink.style.backgroundColor = 'green'
+  if (event.key === 'b') userLink.style.backgroundColor = 'blue'
+}
 
 // Inflate and deflate animation #Interface
 
