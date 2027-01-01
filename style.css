@@ -121,6 +121,17 @@ a[href="#design"] {
 }
 
 /* Color change animation on the Sprint 5 link */
+/* Rotate animation on the The link */
+.rotate {
+  animation-name: rotate;
+  animation-duration: 1s;
+}
+
+@keyframes rotate {
+  0%   { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
 /* Flip animation on the Flow link */
 a[href="#flow"] {
   transition: transform 0.4s;
