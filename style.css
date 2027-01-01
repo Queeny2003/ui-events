@@ -153,6 +153,7 @@ a[href="#events"].big-text {
   font-size: 4rem;
 }
 
+/* Precise cursor animation on the Interaction link */
 a[href="#interaction"] {
   cursor: crosshair;
 }

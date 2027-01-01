@@ -2,6 +2,7 @@
    Als je op het 2e linkje klikt (Design), springt deze omhoog */
    
 // Jumping animation #design
+
 // Stap 1: selecteer het Design linkje, en sla deze op in een variabele
 let designLink = document.querySelector('a[href="#design"]')
 
@@ -25,6 +26,7 @@ designLink.addEventListener('animationend', jumpHandler)
 // Maak bijvoorbeeld een scale animatie als je op de Frontend link klikt
 
 // Scale animation #frontend
+
 // Stap 1: querySelector
 // let scaleLink = document.querySelector('a[href="#"])
 let frontendLink = document.querySelector('a[href="#frontend"]')
@@ -41,6 +43,7 @@ function scaleFrontend() {
 frontendLink.addEventListener('animationend', scaleFrontend)
 
 // Translate animation #and 
+
 // Stap 1: querySelector
 let andLink = document.querySelector('a[href="#and"]')
 
@@ -52,6 +55,8 @@ function translateAnd() {
   andLink.classList.toggle('translate')
 }
 andLink.addEventListener('animationend', translateAnd)
+
+// Shake animation #development
 
 // Stap 1: querySelector
 let developmentLink = document.querySelector('a[href="#development"]')
@@ -66,6 +71,7 @@ function shakeDevelopment() {
 developmentLink.addEventListener('animationend', shakeDevelopment)
 
 // Color animation #sprint5 
+
 // Stap 1: querySelector
 let sprint5Link = document.querySelector('a[href="#sprint-5"]')
 
@@ -78,6 +84,7 @@ function focusSprint5() {
 
 // Remove the class when the animation ends 
 
+// Text switch #fix
 
 // Stap 1: querySelector
 
@@ -86,6 +93,7 @@ function focusSprint5() {
 // Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
 
 
+// Rotate animation #The 
 
 // Stap 1: querySelector
 
