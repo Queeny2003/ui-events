@@ -125,6 +125,15 @@ a[href="#design"] {
 /* Color change animation on the Sprint 5 link */
 .focus {
   animation: colors 5s;
+/* Flip animation on the Flow link */
+a[href="#flow"] {
+  transition: transform 0.4s;
+}
+
+a[href="#flow"].flip {
+  transform: rotateY(180deg);
+}
+
 /* Color change animation on the User link */
 a[href="#user"] {
   transition: background-color 0.4s;
