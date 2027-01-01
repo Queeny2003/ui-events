@@ -138,13 +138,27 @@ sprint5Link.addEventListener('animationend', focusSprint5)
 // Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
 
 
+// Text resize scroll #Events 
 
 // Stap 1: querySelector
+const eventsLink = document.querySelector('a[href="#events"]')
 
 // Stap 2: addEventListener
+document.addEventListener('wheel', growText)
+document.addEventListener('wheel', shrinkText)
 
 // Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
+function growText(event) {
+  if (event.deltaY > 0) {
+    eventsLink.classList.add('big-text')
+  }
+}
 
+function shrinkText(event) {
+  if (event.deltaY < 0) {
+    eventsLink.classList.remove('big-text')
+  }
+}
 
 // radial gradient mousemove #Interaction
 
