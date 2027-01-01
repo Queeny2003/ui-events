@@ -146,10 +146,19 @@ sprint5Link.addEventListener('animationend', focusSprint5)
 // Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
 
 
+// radial gradient mousemove #Interaction
 
 // Stap 1: querySelector
+let interactionLink = document.querySelector('a[href="#interaction"]')
 
 // Stap 2: addEventListener
+interactionLink.addEventListener('mousemove', moveGradient)
 
 // Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
+function moveGradient(event) {
+  let x = event.offsetX
+  let y = event.offsetY
+  interactionLink.style.background =
+    `radial-gradient(circle at ${x}px ${y}px, #9d7beb, #050840)`
+}
 
