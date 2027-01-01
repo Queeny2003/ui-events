@@ -125,6 +125,13 @@ a[href="#design"] {
 /* Color change animation on the Sprint 5 link */
 .focus {
   animation: colors 5s;
+/* Text resize scroll animation on the Events link */
+a[href="#events"] {
+  transition: font-size 0.2s;
+}
+
+a[href="#events"].big-text {
+  font-size: 4rem;
 }
 
 @keyframes colors {
