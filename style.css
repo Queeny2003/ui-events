@@ -125,6 +125,11 @@ a[href="#design"] {
 /* Color change animation on the Sprint 5 link */
 .focus {
   animation: colors 5s;
+/* Color change animation on the User link */
+a[href="#user"] {
+  transition: background-color 0.4s;
+}
+
 /* Balloon animation on the Interface link */
 a[href="#interface"] {
   transition: transform 0.6s;
